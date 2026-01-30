@@ -1,0 +1,243 @@
+HQPower
+Comments:
+"Author: LJ Robin
+Version 1.0
+Tested: Yes (Works)
+
+
+
+
+
+
+
+
+
+"
+VDP250MH7
+7
+5
+6
+VDP250MH7op.gif
+2
+14
+15
+Open.BMP
+31
+Turbine3.BMP
+47
+triangle23.BMP
+63
+Custom Gobo 041.bmp
+79
+Custom Gobo 013.bmp
+95
+812-gobo11.bmp
+111
+3DNut.bmp
+127
+Red hes.BMP
+128
+CCW Slow.bmp
+160
+CCW Medium.bmp
+191
+CCW Fast.bmp
+192
+CW Slow.bmp
+224
+CW Medium.bmp
+255
+CW Fast.bmp
+1
+23
+7
+White.bmp
+15
+UV.bmp
+23
+Pink 312.bmp
+31
+Green 206.bmp
+39
+Oranje.bmp
+47
+lightblue.bmp
+55
+Y52-Yellow.bmp
+63
+Magenta 501.bmp
+64
+White.bmp
+72
+Magenta 501.bmp
+80
+Y52-Yellow.bmp
+88
+lightblue.bmp
+96
+Oranje.bmp
+104
+Green 206.bmp
+111
+Pink 312.bmp
+120
+UV.bmp
+127
+White.bmp
+128
+CW Slow.bmp
+159
+CW Medium.bmp
+191
+CW Fast.bmp
+192
+CCW Slow.bmp
+224
+CCW Medium.bmp
+255
+CCW Fast.bmp
+3
+7
+15
+STOP_.bmp
+16
+CW Slow.bmp
+76
+CW Medium.bmp
+135
+CW Fast.bmp
+136
+CCW Slow.bmp
+196
+CCW Medium.bmp
+255
+CCW Fast.bmp
+0
+4
+128
+0
+ 0 
+Color1
+Gobo1
+GoboRot
+Dimmer
+Pan16bit
+Tilt16bit
+Prism
+4
+243
+188
+134
+4
+
+
+
+4
+249
+2
+
+7
+Macros
+ 11 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+255
+prism_on.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+239
+prism_on_F.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+127
+prism_on_M.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+16
+prism_on_S.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+15
+prism_off.bmp
+-1 
+-1 
+-1 
+134
+-1 
+-1 
+-1 
+STROBE_fast2.bmp
+-1 
+-1 
+-1 
+188
+-1 
+-1 
+-1 
+STROBE_med2.bmp
+-1 
+-1 
+-1 
+243
+-1 
+-1 
+-1 
+STROBE_slow2.bmp
+-1 
+-1 
+-1 
+133
+-1 
+-1 
+-1 
+strobeoff.bmp
+
+ 0 
+
+0
+
+
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+128
+
+
+
+
+
+0
+0
+0
+0
+0
+0
+0

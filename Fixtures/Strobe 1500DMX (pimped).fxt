@@ -1,0 +1,107 @@
+Stairville
+Comments:
+"Stairville Strobe 1500 DMX (pimped!)
+www.hoelscher-hi.de
+
+Version: 1.0
+Author: Lexi
+
+
+"
+Strobe 1500DMX (pimped)
+3
+
+
+Stairville_Strobe1500DMX.gif
+1
+9
+0
+Strobe_OFF.bmp
+6
+Strobe_1Hz.bmp
+15
+Strobe_1.5Hz.bmp
+27
+Strobe_2Hz.bmp
+57
+Strobe_3Hz.bmp
+90
+Strobe_4Hz.bmp
+121
+Strobe_5Hz.bmp
+182
+Strobe_7Hz.bmp
+251
+Strobe_10Hz.bmp
+0
+3
+4
+0
+Strobe_mode_norm.bmp
+100
+Strobe_mode_blinder.bmp
+160
+Strobe_mode_sf.bmp
+255
+Strobe_mode_sync2.bmp
+0
+2
+255
+0
+ 0 
+Speed
+Intensity
+Mode
+1
+50
+125
+200
+2
+
+
+
+
+
+
+
+
+Macros
+ 7 
+-1 
+0
+-1 
+PercentB_0.bmp
+-1 
+64
+-1 
+PercentB_25.bmp
+-1 
+128
+-1 
+PercentB_50.bmp
+-1 
+192
+-1 
+PercentB_75.bmp
+-1 
+255
+-1 
+PercentB_100.bmp
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+255

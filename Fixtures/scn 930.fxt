@@ -1,0 +1,250 @@
+CONTEST
+Comments:
+"Contest SCN930 Scanner
+Created by Vinzalex
+Modified by Andre M. Ray
+Beta 0.99
+Untested
+
+
+
+
+
+"
+SCN930
+5
+3
+4
+ADJ_AccuScan250.gif
+2
+33
+0
+SHUTTER_closed.bmp
+9
+scan25-Open.BMP
+15
+Star2.BMP
+21
+Arrow.bmp
+27
+scan25-SimpleTurbine.BMP
+33
+Pling.BMP
+39
+scan25-Holes.BMP
+45
+Pinwheel.gif
+51
+Splatter2.bmp
+57
+PAT252Gobo10.bmp
+63
+Phat Fan.bmp
+69
+PAT252Gobo08.bmp
+75
+inf wheel.bmp
+81
+shell.gif
+87
+scan25-Phone.BMP
+93
+Concept2-19.BMP
+99
+PAT252Gobo03.bmp
+105
+shake15.bmp
+113
+shake14.bmp
+121
+shake13.bmp
+129
+shake12.bmp
+137
+shake11.bmp
+145
+shake10.bmp
+153
+shake09.bmp
+161
+shake08.bmp
+169
+shake07.bmp
+177
+shake06.bmp
+185
+shake05.bmp
+193
+shake04.bmp
+201
+shake03.bmp
+209
+shake02.bmp
+217
+shake01.bmp
+238
+MOJO3Go01 shake.bmp
+1
+21
+0
+White.bmp
+7
+Red 308.bmp
+14
+Blue 105.bmp
+21
+Green 205.bmp
+28
+Yellow 603.bmp
+35
+pink1.bmp
+42
+Yellow 601.bmp
+49
+Green 206.bmp
+56
+Pink.bmp
+63
+blue1.bmp
+70
+Yellow 604.bmp
+77
+Green 203.bmp
+84
+Pink.bmp
+91
+Red 305.bmp
+98
+BlueGreen.bmp
+105
+Red 304.bmp
+112
+Green 201.bmp
+119
+Blue 102.bmp
+128
+Rainbow.bmp
+188
+stop.gif
+194
+Rainbow.bmp
+0
+0
+2
+9
+0
+ 0 
+Couleur
+Shutter
+Pan
+Tilt
+Prog
+
+
+
+
+
+
+
+
+5
+90
+
+
+
+Macros
+ 13 
+-1 
+-1 
+-1 
+-1 
+90
+reset.bmp
+-1 
+-1 
+-1 
+-1 
+110
+macro1.bmp
+-1 
+-1 
+-1 
+-1 
+130
+macro2.bmp
+-1 
+-1 
+-1 
+-1 
+150
+macro3.bmp
+-1 
+-1 
+-1 
+-1 
+170
+macro4.bmp
+-1 
+-1 
+-1 
+-1 
+190
+macro5.bmp
+-1 
+-1 
+-1 
+-1 
+210
+macro6.bmp
+-1 
+-1 
+-1 
+-1 
+230
+macro7.bmp
+-1 
+-1 
+-1 
+-1 
+250
+macro8.bmp
+-1 
+-1 
+-1 
+-1 
+30
+Colour_Smooth.bmp
+-1 
+-1 
+-1 
+-1 
+10
+Colour_Step.bmp
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+
+
+
+
+
+
+
+0
+9
+255
+255
+0

@@ -1,0 +1,155 @@
+MARTIN
+Comments:
+"By: Pedro Cruz, PT
+on: 28/06/06
+Tested: Yes
+
+
+
+
+
+
+"
+Roboscan 1220 XR
+13
+10
+11
+Roboscan 1220 PRO XR.gif
+9
+6
+0
+Open.BMP
+80
+CTC 5500-2900.bmp
+120
+Frost.bmp
+160
+3Facet.bmp
+210
+Open.BMP
+250
+5Facet.bmp
+3
+16
+0
+White.bmp
+10
+Red.bmp
+20
+Pink.bmp
+30
+Cyan 201.Bmp
+40
+Yellow 601.bmp
+50
+Orange.bmp
+60
+Darkblue.bmp
+70
+magenta.bmp
+80
+Green.bmp
+90
+Lavender.bmp
+162
+RainbowFWD-fast.bmp
+184
+RAINBOWFWD-MED.Bmp
+208
+RainbowFWD-slow.bmp
+209
+RainbowREW-slow.bmp
+231
+RAINBOWREW-MED.Bmp
+255
+RainbowREW-fast.bmp
+4
+10
+0
+Open.BMP
+20
+stars.bmp
+40
+bigstar.BMP
+60
+Holes.BMP
+80
+Cone.bmp
+100
+Pling.BMP
+120
+812-gobo11.bmp
+140
+bells.BMP
+160
+Flowers.BMP
+180
+Turbine2.bmp
+0
+2
+255
+1
+ 0 
+Lamp
+Dimmer
+Color
+Gobo 1
+Gobo 2
+Rotation
+Focus
+Iris
+Filters
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+1
+177
+120
+50
+2
+8
+7
+
+1
+250
+6
+
+
+Macros
+ 2 
+
+ 0 
+
+5
+9
+0
+Open.BMP
+30
+H-Bar.BMP
+55
+Triangle.BMP
+80
+Phone.BMP
+110
+Wolly.bmp
+135
+H-Bar.BMP
+165
+Triangle.BMP
+200
+Phone.BMP
+230
+Wolly.bmp
+12
+13
+0
+0
+ 0 
+1
+254
+246
+ 0 
+ 0 
+
+

@@ -1,0 +1,109 @@
+JBSystems
+Comments:
+"Author: Martin Harris
+Version 1.0
+Tested: Yes 
+Device: Velleman K8062 & Entec Open USB
+Date: August 2009"
+InvincibLED
+3
+
+
+InvincibLED.gif
+0
+2
+8
+000
+Green.bmp
+040
+GreenBlue.bmp
+080
+Blue.bmp
+120
+blue-red.bmp
+160
+Red.bmp
+200
+green-red.bmp
+240
+Green.bmp
+255
+green-red-blue.bmp
+0
+0
+1
+255
+0
+ 0 
+Shutter
+Colour
+Movement
+1
+220
+230
+240
+
+
+
+
+
+
+
+
+
+Macros
+ 9 
+-1 
+-1 
+220
+Rotating CCW Fast.bmp
+-1 
+-1 
+180
+Rotating CCW Medium.bmp
+-1 
+-1 
+140
+Rotating CCW Slow.bmp
+-1 
+-1 
+127
+stoprotate.gif
+-1 
+-1 
+110
+Rotating CW Slow.bmp
+-1 
+-1 
+70
+Rotating CW Medium.bmp
+-1 
+-1 
+30
+Rotating CW Fast.bmp
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+
+
+
+
+
+
+
+0
+0
+127

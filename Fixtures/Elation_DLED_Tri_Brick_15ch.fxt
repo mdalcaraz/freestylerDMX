@@ -1,0 +1,266 @@
+Elation
+Comments:
+"Created by Jan_K
+25/2 - 2015
+15ch mode. Not tested"
+DLED_Tri_Brick 15ch
+15
+ 0 
+ 0 
+Elation_dled_tri_brick.gif
+13
+9
+0
+Generic\Misc_Text_Off.gif
+25
+Generic\Misc_01.gif
+55
+Generic\Misc_02.gif
+85
+Generic\Misc_03.gif
+115
+Generic\Misc_04.gif
+145
+Generic\Misc_05.gif
+175
+Generic\Misc_06.gif
+205
+Generic\Misc_07.gif
+235
+Generic\Misc_08.gif
+0
+0
+0
+0
+0
+0
+ 1 
+0
+0
+0
+Red 1
+Green 1
+Blue 1
+Red 2
+Green 2
+Blue 2
+Red 3
+Green 3
+Blue 3
+Red 4
+Green 4
+Blue 4
+Program
+Strobe
+Dimmer
+14
+1
+64
+127
+15
+
+
+
+
+
+15
+
+
+Macros
+ 8 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+128
+-1 
+Generic\Misc_Strobe_Electro_Slow.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+144
+-1 
+Generic\Misc_Strobe_Electro_Med.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+159
+-1 
+Generic\Misc_Strobe_Electro_Fast.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+192
+-1 
+Generic\Misc_Strobe_Random_S.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+208
+-1 
+Generic\Misc_Strobe_Random_M.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+223
+-1 
+Generic\Misc_Strobe_Random_F.gif
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 1 
+ 0 
+
+
+0
+255
+
+
+
+
+0
+255
+255
+255
+255
+255
+255
+255
+255
+255
+255
+255
+255
+0
+0
+255
+
+
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+1
+4-0-0-0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+
+
+-1
+Sliders
+ 0 

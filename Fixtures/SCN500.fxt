@@ -1,0 +1,89 @@
+Contest
+Comments:
+"Version: 1.1 (2006-08-12)
+Tested: yes, by DjMomo [at] free [dot] fr
+
+Updates : strobe channel max value.
+
+
+
+
+
+"
+SCN500
+4
+3
+4
+scn500.gif
+2
+14
+33
+Open.BMP
+49
+Contest-red.bmp
+65
+Contest-Blue.bmp
+81
+Contest-Yellow.bmp
+96
+Contest-Cone.bmp
+113
+Contest-Sun.bmp
+128
+Contest-Turbine.bmp
+145
+Contest-GreenFlower.bmp
+161
+Contest-RedBlueFlower.bmp
+177
+Contest-BlueFlower.bmp
+193
+Contest-YellowGobo.bmp
+209
+Contest-Multi.bmp
+225
+Contest-BlueStars.bmp
+241
+CWRotate.bmp
+0
+0
+0
+1
+33
+11
+ 0 
+Lamp
+Gobo
+Pan
+Tilt
+1
+65
+100
+240
+
+
+
+
+1
+255
+
+
+
+Macros
+ 2 
+
+ 0 
+
+0
+0
+0
+
+
+ 0 
+1
+10
+0
+ 0 
+ 0 
+
+

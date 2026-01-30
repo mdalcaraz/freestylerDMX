@@ -1,0 +1,456 @@
+Robe
+Comments:
+"Mode 1 = 31-CH
+Version 1.0
+140529"
+Robin 300 PLASMA Spot
+31
+1
+2
+Robe-Robin300-Plasma-Spot (klein).gif
+17
+15
+0
+Misc_Shutter_Open.gif
+4
+Rotation Gobe Wheel\1.gif
+8
+Rotation Gobe Wheel\2.gif
+12
+Rotation Gobe Wheel\3.gif
+16
+Rotation Gobe Wheel\4.gif
+20
+Rotation Gobe Wheel\5.gif
+24
+Rotation Gobe Wheel\6.gif
+28
+Rotation Gobe Wheel\7.gif
+32
+Rotation Gobe Wheel\1.gif
+36
+Rotation Gobe Wheel\2.gif
+40
+Rotation Gobe Wheel\3.gif
+44
+Rotation Gobe Wheel\4.gif
+48
+Rotation Gobe Wheel\5.gif
+52
+Rotation Gobe Wheel\6.gif
+56
+Rotation Gobe Wheel\7.gif
+7
+9
+128
+AmericanDJ_DynastyScan_DMX_Color_White.gif
+134
+Colour Wheel\1.gif
+141
+Colour Wheel\2.gif
+149
+Colour Wheel\3.gif
+158
+Colour Wheel\4.gif
+168
+Colour Wheel\5.gif
+178
+Colour Wheel\6.gif
+185
+Colour Wheel\7.gif
+246
+Music Change.bmp
+17
+17
+60
+Rotation Gobe Wheel\1.gif
+70
+Rotation Gobe Wheel\2.gif
+80
+Rotation Gobe Wheel\3.gif
+90
+Rotation Gobe Wheel\4.gif
+100
+Rotation Gobe Wheel\5.gif
+110
+Rotation Gobe Wheel\6.gif
+120
+Rotation Gobe Wheel\7.gif
+130
+Rotation Gobe Wheel\1.gif
+140
+Rotation Gobe Wheel\2.gif
+150
+Rotation Gobe Wheel\3.gif
+160
+Rotation Gobe Wheel\4.gif
+170
+Rotation Gobe Wheel\5.gif
+180
+Rotation Gobe Wheel\6.gif
+190
+Rotation Gobe Wheel\7.gif
+200
+q-spot-Open.bmp
+222
+ROTATION_no.bmp
+246
+Music Change.bmp
+13
+32
+4
+macrooff.bmp
+12
+macro1.bmp
+20
+macro2.bmp
+28
+macro3.bmp
+36
+macro4.bmp
+44
+macro5.bmp
+52
+macro6.bmp
+60
+macro7.bmp
+68
+macro8.bmp
+76
+macro9.bmp
+84
+macro10.bmp
+92
+macro11.bmp
+100
+macro12.bmp
+108
+macro13.bmp
+116
+macro14.bmp
+124
+macro15.bmp
+132
+macro16.bmp
+140
+macro17.bmp
+148
+macro18.bmp
+156
+macro19.bmp
+164
+macro20.bmp
+172
+macro21.bmp
+180
+macro22.bmp
+188
+macro23.bmp
+196
+macro24.bmp
+204
+macro25.bmp
+212
+macro26.bmp
+220
+macro27.bmp
+228
+macro28.bmp
+236
+macro29.bmp
+242
+macro30.bmp
+246
+Music Change.bmp
+0
+255
+1
+ 1 
+9
+10
+11
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+
+Lamp
+Color1
+
+Cyan
+Magenta
+Yellow
+White
+Color2
+
+Gobo3
+
+Gobo2
+GoboRot2
+
+Prism
+PrismRot.
+Frost 2
+Iris
+
+Zoom
+
+Focus
+
+Strobe
+Dimmer
+
+29
+64
+79
+95
+30
+23
+27
+25
+6
+200
+18
+18
+20
+Macros
+ 5 
+-1 
+-1 
+-1 
+-1 
+0
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+maxspeedtracking.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+maxspeedvector.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+minspeedvector.bmp
+12
+ 0 
+22
+15
+11
+65
+Static Gobo Wheel\1.gif
+70
+Static Gobo Wheel\2.gif
+75
+Static Gobo Wheel\3.gif
+80
+Static Gobo Wheel\4.gif
+85
+Static Gobo Wheel\5.gif
+90
+Static Gobo Wheel\6.gif
+95
+Static Gobo Wheel\7.gif
+100
+Static Gobo Wheel\8.gif
+105
+Static Gobo Wheel\9.gif
+220
+q-spot-Open.bmp
+246
+Music Change.bmp
+3
+4
+22
+21
+ 0 
+6
+130
+230
+ 0 
+ 0 
+
+0
+0
+255
+
+
+
+
+32
+127
+127
+127
+127
+255
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+255
+255
+0
+540
+280
+127
+127
+127
+127
+1
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+4
+
+4
+CH05=CH05-15
+4
+Ch05=CH05+15
+179
+1
+255
+0
+255
+0
+255
+0
+255
+0
+179
+1
+255
+190
+0
+0-0-0-0
+
+
+1
+10
+11
+2
+3
+10
+5
+12
+

@@ -1,0 +1,84 @@
+VARI*LITE
+Comments:
+"Author: Raúl Gómez
+www.albadalejo.com
+
+Version: 1.0
+Tested: No
+
+
+"
+VL3000 Wash 16bit
+16
+2
+4
+vl3000wash.gif
+0
+11
+7
+0
+White.bmp
+31
+UV.bmp
+62
+Orange.bmp
+93
+Green.bmp
+124
+DarkMagenta.bmp
+155
+magenta.bmp
+186
+Red.bmp
+0
+0
+1
+255
+0
+ 1 
+8
+10
+9
+Intensity
+Pan Hi
+Pan Lo
+Tilt Hi
+Tilt Lo
+Edge
+CTO
+Cyan
+Yellow
+Magenta
+Color
+Shutter
+Focus Time
+Color Time
+Beam Time
+Control
+12
+13
+121
+255
+1
+
+6
+
+16
+84
+
+
+
+Macros
+ 2 
+7
+ 0 
+
+0
+3
+5
+0
+0
+ 0 
+16
+255
+169

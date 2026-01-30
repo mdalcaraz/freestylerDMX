@@ -1,0 +1,132 @@
+VARI*LITE
+Comments:
+"Author: Raúl Gómez
+www.albadalejo.com
+
+Version: 1.0
+Tested: No
+
+"
+VL3000 Spot 16bit
+28
+2
+4
+vl3000.gif
+13
+6
+0
+Open.BMP
+13
+alpharays.bmp
+30
+nightsky.bmp
+52
+tribalbreakup.bmp
+70
+pebbles.bmp
+90
+glaciergag.bmp
+12
+7
+0
+White.bmp
+31
+UV.bmp
+62
+Orange.bmp
+93
+Green.bmp
+124
+DarkMagenta.bmp
+155
+magenta.bmp
+186
+Red.bmp
+16
+6
+0
+Open.BMP
+13
+palmleaves.bmp
+30
+shockbreakup.bmp
+52
+unevenbars.bmp
+70
+iceblocksgag.bmp
+90
+dropletsgag.bmp
+0
+1
+255
+0
+ 1 
+9
+11
+10
+Intensity
+Pan Hi
+Pan Lo
+Tilt Hi
+Tilt Lo
+Edge
+Zoom
+CTO
+Blue
+Amber
+Magenta
+Color
+Gobo1
+Gobo1 Rot
+Gobo1 Fine
+Gobo2
+Gobo2 Rot
+Gobo2 Fine
+Gobo3
+Gobo3 Rot
+Gobo3 Fine
+Iris
+Strobe
+Focus Time
+Color Time
+Beam Time
+Gobo Time
+Control
+23
+13
+121
+255
+1
+22
+6
+7
+28
+84
+14
+17
+
+Macros
+ 2 
+8
+ 0 
+
+19
+5
+0
+Open.BMP
+25
+3sideprism.bmp
+45
+colorgobo.bmp
+65
+trianglebreakup.bmp
+85
+circleovals.bmp
+3
+5
+0
+0
+ 0 
+28
+255
+169

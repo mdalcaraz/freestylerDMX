@@ -1,0 +1,207 @@
+glp
+Comments:
+"
+
+"
+ypoc250_V1_laser
+15
+1
+3
+ypoc250.gif
+6
+19
+8
+812-gobo11.bmp
+16
+812-gobo10.bmp
+24
+c_blustars.bmp
+32
+MOJO1Go05.BMP
+40
+Concept2-3.BMP
+48
+Pear Drops.bmp
+56
+Open Gobo.bmp
+64
+Open.BMP
+72
+812-gobo11.bmp
+80
+812-gobo10.bmp
+88
+c_blustars.bmp
+96
+MOJO1Go05.BMP
+104
+Concept2-3.BMP
+112
+Pear Drops.bmp
+120
+Open.BMP
+159
+Rotating CW Slow.bmp
+202
+CCW Fast.bmp
+222
+CCW Slow.bmp
+235
+CCW Fast.bmp
+5
+53
+2
+rotating bar.bmp
+4
+Cyan 401.bmp
+6
+rotating bar.bmp
+8
+MediumBlue.bmp
+10
+rotating bar.bmp
+12
+pourpre.bmp
+14
+rotating bar.bmp
+16
+Rose.bmp
+18
+rotating bar.bmp
+20
+Pink.bmp
+22
+rotating bar.bmp
+24
+Orange.bmp
+26
+rotating bar.bmp
+28
+Yellow.bmp
+30
+rotating bar.bmp
+32
+Std3.bmp
+34
+rotating bar.bmp
+36
+scan25-lightblue.bmp
+38
+rotating bar.bmp
+40
+Std8.bmp
+42
+rotating bar.bmp
+44
+Red.bmp
+46
+rotating bar.bmp
+48
+White.bmp
+64
+White.bmp
+66
+rotating bar.bmp
+68
+Cyan 401.bmp
+70
+rotating bar.bmp
+72
+MediumBlue.bmp
+74
+rotating bar.bmp
+76
+pourpre.bmp
+78
+rotating bar.bmp
+80
+Rose.bmp
+82
+rotating bar.bmp
+84
+Pink.bmp
+86
+rotating bar.bmp
+88
+Orange.bmp
+90
+rotating bar.bmp
+92
+Yellow.bmp
+94
+rotating bar.bmp
+96
+Std3.bmp
+98
+rotating bar.bmp
+100
+scan25-lightblue.bmp
+102
+rotating bar.bmp
+104
+Std8.bmp
+106
+rotating bar.bmp
+108
+Red.bmp
+110
+rotating bar.bmp
+112
+White.bmp
+128
+CW Slow.bmp
+192
+CW Fast.bmp
+254
+CWRotate.bmp
+255
+Fast_CWRotate.bmp
+0
+0
+9
+255
+0
+ 0 
+Pan
+Pan16bit
+Tilt
+Tilt16bit
+Color
+Gobo
+GoboRot
+PrismRot.
+Shutter
+Dimmer
+Focus
+Lamp
+Zoom
+Speed P/T
+Laser
+9
+60
+140
+230
+10
+7
+11
+
+12
+255
+7
+7
+8
+Macros
+ 2 
+
+ 0 
+
+0
+2
+4
+0
+8
+ 0 
+12
+
+235
+ 0 

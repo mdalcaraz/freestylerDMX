@@ -1,0 +1,404 @@
+Showtec
+Comments:
+"Niels Mannaerts
+16-11-2008
+niels.mannaerts@gmail.com
+
+
+
+"
+Phantom Mk. II
+9
+1
+3
+Phantom.gif
+7
+32
+8
+Open Gobo.bmp
+24
+Gobo 1.bmp
+40
+Gobo 2.BMP
+56
+Gobo 3.bmp
+72
+Gobo 4.BMP
+88
+Gobo 5.bmp
+104
+Gobo 6.bmp
+120
+Gobo 7.bmp
+133
+Open Gobo Shake Slow.bmp
+139
+Open Gobo Shake Med.bmp
+144
+Open Gobo Shake Fast.bmp
+145
+Gobo 1 Shake Slow.bmp
+151
+Gobo 1 Shake Med.bmp
+156
+Gobo 1 Shake Fast.bmp
+157
+Gobo 2 Shake Slow.bmp
+163
+Gobo 2 Shake Med.bmp
+168
+Gobo 2 Shake Fast.bmp
+169
+Gobo 3 Shake Slow.bmp
+175
+Gobo 3 Shake Med.bmp
+180
+Gobo 3 Shake Fast.bmp
+181
+Gobo 4 Shake Slow.bmp
+187
+Gobo 4 Shake Med.bmp
+192
+Gobo 4 Shake Fast.bmp
+193
+Gobo 5 Shake Slow.bmp
+199
+Gobo 5 Shake Med.bmp
+204
+Gobo 5 Shake Fast.bmp
+205
+Gobo 6 Shake Slow.bmp
+211
+Gobo 6 Shake Med.bmp
+216
+Gobo 6 Shake Fast.bmp
+229
+GoboRoationSlow.bmp
+242
+GoboRoationMed.bmp
+255
+GoboRoationFast.bmp
+8
+25
+6
+White.bmp
+19
+Red 304.bmp
+31
+Blue 102.bmp
+44
+Yellow 601.bmp
+56
+Green 203.bmp
+69
+Pink.bmp
+81
+UV.bmp
+94
+lightblue.bmp
+106
+Orange 306.bmp
+119
+Purple.bmp
+131
+OrangePurple.bmp
+138
+LightBlueOrange.bmp
+145
+UV - cyan.bmp
+152
+Pink - UV.bmp
+159
+green-turqois.bmp
+166
+Yellowgreen.bmp
+173
+blueandyellow.bmp
+180
+Red-blue.bmp
+187
+white-red.bmp
+195
+RainbowFWD-fast.bmp
+205
+RAINBOWFWD-MED.Bmp
+215
+RainbowFWD-slow.bmp
+230
+RainbowREW-slow.bmp
+240
+RAINBOWREW-MED.Bmp
+250
+RainbowREW-fast.bmp
+0
+0
+6
+130
+0
+ 0 
+Pan
+Pan16bit
+Tilt
+Tilt16bit
+R&Spd P/T
+Dimmer
+Gobo1
+Color1
+GoboRot1
+6
+64
+80
+95
+6
+
+
+
+5
+202
+9
+
+
+Macros
+ 23 
+-1 
+-1 
+-1 
+-1 
+200
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed0.bmp
+-1 
+-1 
+-1 
+-1 
+177
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed1.bmp
+-1 
+-1 
+-1 
+-1 
+152
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed2.bmp
+-1 
+-1 
+-1 
+-1 
+127
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed3.bmp
+-1 
+-1 
+-1 
+-1 
+102
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed4.bmp
+-1 
+-1 
+-1 
+-1 
+77
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed5.bmp
+-1 
+-1 
+-1 
+-1 
+52
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed6.bmp
+-1 
+-1 
+-1 
+-1 
+27
+-1 
+-1 
+-1 
+-1 
+PanTiltSpeed7.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+189
+Rotating CW Slow.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+159
+Rotating CW Medium.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+128
+Rotating CW Fast.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+194
+Rotating CCW Slow.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+225
+Rotating CCW Medium.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+255
+Rotating CCW Fast.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+192
+Stop.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+164
+-1 
+-1 
+-1 
+PulsSlow.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+176
+-1 
+-1 
+-1 
+PulsMed.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+187
+-1 
+-1 
+-1 
+PulsFast.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+195
+-1 
+-1 
+-1 
+PulsSlow2.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+208
+-1 
+-1 
+-1 
+PulsMed2.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+219
+-1 
+-1 
+-1 
+PulsFast2.bmp
+
+ 0 
+
+0
+2
+4
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+4
+63
+
+
+
+
+
+127
+127
+127
+127
+0
+63
+0
+0
+0

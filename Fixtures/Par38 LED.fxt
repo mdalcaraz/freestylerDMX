@@ -1,0 +1,127 @@
+Empire
+Comments:
+"PAR-38 RGB 10mm LED's
+
+Author: Lexi, 2007
+Version: 1.0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"
+Par38 LED
+4
+
+
+par38-led.gif
+0
+0
+0
+0
+4
+189
+0
+ 1 
+1
+2
+3
+Red
+Green
+Blue
+Dimmer
+4
+195
+220
+250
+4
+
+
+
+
+
+
+
+
+Macros
+ 11 
+255
+0
+0
+-1 
+Red.bmp
+255
+255
+0
+-1 
+Yellow.bmp
+0
+255
+0
+-1 
+Green 203.bmp
+0
+255
+255
+-1 
+Cyan 401.bmp
+0
+0
+255
+-1 
+Blue.bmp
+255
+0
+255
+-1 
+Magenta+.bmp
+255
+255
+255
+-1 
+White_.bmp
+-1 
+-1 
+-1 
+255
+ON_c.bmp
+-1 
+-1 
+-1 
+0
+OFF_.bmp
+4
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+4
+189
+0
+ 1 
+ 0 
+
+
+0
+189

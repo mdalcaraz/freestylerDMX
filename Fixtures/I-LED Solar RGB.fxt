@@ -1,0 +1,171 @@
+JBSystems
+Comments:
+"Author: Martin Harris
+Version 1.0
+Tested: Yes 
+Device: Velleman K8062 & Entec Open USB
+Date: August 2009
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+"
+I-LED solar RGB
+3
+
+
+LED solar RGB.gif
+0
+0
+0
+0
+0
+0
+0
+ 0 
+Lamp
+Colour Mix
+Rotation
+1
+205
+
+225
+
+
+
+
+
+
+
+
+
+Macros
+ 24 
+0
+-1 
+-1 
+lamp_off.bmp
+40
+-1 
+-1 
+Open4.BMP
+80
+-1 
+-1 
+Open3.bmp
+110
+-1 
+-1 
+Open Gobo.bmp
+180
+-1 
+-1 
+Open.BMP
+215
+-1 
+-1 
+STROBE_slow2.bmp
+230
+-1 
+-1 
+STROBE_med2.bmp
+245
+-1 
+-1 
+STROBE_fast2.bmp
+-1 
+-1 
+5
+ROTATION_f_ccw.bmp
+-1 
+-1 
+60
+ROTATION_m_ccw.bmp
+-1 
+-1 
+110
+ROTATION_s_ccw.bmp
+-1 
+-1 
+125
+stopmove.gif
+-1 
+-1 
+140
+ROTATION_s_cw.bmp
+-1 
+-1 
+190
+ROTATION_m_cw.bmp
+-1 
+-1 
+245
+ROTATION_f_cw.bmp
+-1 
+0
+-1 
+Green 203.bmp
+-1 
+40
+-1 
+Green Blue.gif
+-1 
+80
+-1 
+Blue.gif
+-1 
+120
+-1 
+Blue Red.gif
+-1 
+160
+-1 
+Red.gif
+-1 
+200
+-1 
+Red Green.gif
+-1 
+255
+-1 
+Red Green Blue.gif
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+0
+ 0 
+ 0 
+
+
+
+245
+
+
+
+
+
+0
+0
+0

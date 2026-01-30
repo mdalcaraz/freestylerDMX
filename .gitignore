@@ -1,0 +1,29 @@
+# Ignorar todo
+*
+
+# Permitir navegar carpetas
+!*/
+
+# Permitir este archivo
+!.gitignore
+
+# Permitir carpetas (1er nivel)
+!Fixtures/
+!Chases/
+!Cues/
+!Shows/
+!Locations/
+!Backups/
+!EasyView_data/
+
+# Permitir TODO lo de adentro
+!Fixtures/**
+!Chases/**
+!Cues/**
+!Shows/**
+!Locations/**
+!Backups/**
+!EasyView_data/**
+
+# Permitir archivos evs (en cualquier parte)
+!*.evs

@@ -1,0 +1,157 @@
+ProLights
+Comments:
+"
+
+
+
+
+
+
+"
+XP 575 Wash
+15
+10
+11
+xp575wash.gif
+0
+3
+11
+0
+White_.bmp
+18
+MediumRed.bmp
+36
+Bleu.bmp
+52
+Green 203.bmp
+72
+Purple 502.bmp
+90
+CTC 3200-5600.bmp
+108
+CTC 5500-2900.bmp
+128
+CW Fast.bmp
+155
+CW Medium.bmp
+187
+CW Slow.bmp
+188
+stop.gif
+0
+7
+32
+0
+off.bmp
+8
+vrx_hot_pink.gif
+16
+Rose.bmp
+24
+vrx_magenta.gif
+32
+lightcyan.bmp
+40
+Cyan 201.Bmp
+48
+CTC 5500-4200.bmp
+56
+LightYellow.bmp
+64
+Yellowgreen.bmp
+72
+scan25-lightgreen.bmp
+80
+Green 206.bmp
+88
+MediumCyan.Bmp
+96
+Blue 101.bmp
+104
+scan25-violet.bmp
+112
+CTC ½MinusGreen.BMP
+120
+lightpink.bmp
+128
+scan25-pink.bmp
+136
+BlueGreen.bmp
+144
+scan25-amber.bmp
+152
+scan25-magenta.bmp
+160
+Cyan.bmp
+168
+CTC 3200-5600.bmp
+176
+scan25-orange.bmp
+184
+Purple.bmp
+192
+Rouge.bmp
+200
+Green 203.bmp
+208
+Std8.bmp
+216
+vrx_neon_green.gif
+224
+CTC 3200-4100.bmp
+232
+Std7.bmp
+240
+Magenta 501.bmp
+248
+812-gren3.bmp
+2
+255
+0
+ 1 
+4
+5
+6
+Dimmer
+Shutter
+Color1
+Cyan
+Magenta
+Yellow
+Color2
+Beam
+Zoom
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+Control
+Lamp
+2
+8
+35
+63
+1
+
+
+9
+14
+192
+
+
+
+Macros
+ 2 
+3
+ 0 
+8
+0
+12
+13
+0
+0
+ 0 
+15
+50
+161
+ 0 

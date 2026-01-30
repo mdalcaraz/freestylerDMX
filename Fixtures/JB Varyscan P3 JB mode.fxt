@@ -1,0 +1,275 @@
+JB-LIGHTING
+Comments:
+"JB-LIGHTING Varyscan P3
+22 DMX channels
+Created by remco_k
+2008-12-10"
+Varyscan P3
+22
+1
+2
+JB Variscan P3.gif
+10
+30
+0
+Open Gobo.bmp
+16
+PAT252Gobo05.bmp
+32
+R_Shatered.bmp
+48
+Raster1.bmp
+64
+Concept2-13.BMP
+80
+scan25-Holes.BMP
+96
+Geni_Line.bmp
+112
+Concept2-13.BMP
+128
+Open Gobo.bmp
+135
+Open Gobo.bmp
+136
+PAT252Gobo05.bmp
+143
+PAT252Gobo05.bmp
+144
+R_Shatered.bmp
+151
+R_Shatered.bmp
+152
+Raster1.bmp
+159
+Raster1.bmp
+160
+Concept2-13.BMP
+167
+Concept2-13.BMP
+168
+scan25-Holes.BMP
+175
+scan25-Holes.BMP
+176
+Geni_Line.bmp
+183
+Geni_Line.bmp
+184
+Concept2-13.BMP
+191
+Concept2-13.BMP
+192
+Rotating CCW Fast.bmp
+208
+Rotating CCW Medium.bmp
+223
+Rotating CCW Slow.bmp
+224
+Rotating CCW Slow.bmp
+240
+Rotating CCW Medium.bmp
+255
+Rotating CCW Fast.bmp
+14
+24
+0
+White.bmp
+4
+white-red.bmp
+8
+Red.bmp
+12
+red-yellow.bmp
+16
+Yellow.bmp
+20
+Yellow-Magenta.bmp
+24
+Magenta+.bmp
+28
+magenta-green.bmp
+32
+Green.bmp
+36
+Green-orange.bmp
+40
+Oranje.bmp
+44
+orange-blue.bmp
+48
+Bleu.bmp
+52
+Blue-green.bmp
+56
+Cyan.bmp
+60
+CyanWhite.bmp
+64
+CCWRotate.bmp
+192
+CCW Fast.bmp
+206
+CCW Medium.bmp
+215
+CCW Slow.bmp
+223
+stop.gif
+232
+CCW Slow.bmp
+239
+CCW Medium.bmp
+249
+CCW Fast.bmp
+12
+24
+0
+Open Gobo.bmp
+16
+Gobo1.bmp
+32
+Gobo2.bmp
+48
+Gobo3.bmp
+64
+Gobo4.bmp
+80
+Gobo5.bmp
+128
+Open Gobo.bmp
+135
+Open Gobo.bmp
+136
+Gobo1.bmp
+143
+Gobo1.bmp
+144
+Gobo2.bmp
+151
+Gobo2.bmp
+152
+Gobo3.bmp
+159
+Gobo3.bmp
+160
+Gobo4.bmp
+175
+Gobo4.bmp
+176
+Gobo5.bmp
+191
+Gobo5.bmp
+192
+Rotating CCW Fast.bmp
+208
+Rotating CCW Medium.bmp
+223
+Rotating CCW Slow.bmp
+224
+Rotating CCW Slow.bmp
+240
+Rotating CCW Medium.bmp
+255
+Rotating CCW Fast.bmp
+15
+7
+0
+Open2.bmp
+16
+lightblue.bmp
+32
+Orange 306M.Bmp
+48
+Pink.bmp
+64
+cyanlight.bmp
+80
+Frost.bmp
+128
+Multicolor1.bmp
+6
+111
+0
+ 0 
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+Lamp
+Shutter
+Dimmer
+Iris
+Focus
+Gobo1
+N/A
+Gobo2
+GoboRot2
+Color1
+Color2
+N/A
+Prism
+PrismRot.
+N/A
+P/T SP
+Effect SP
+Blink Mode
+6
+112
+119
+125
+7
+8
+9
+
+
+
+
+13
+17
+Macros
+ 2 
+
+ 0 
+
+0
+3
+4
+0
+18
+ 0 
+5
+255
+239
+ 0 
+ 0 
+
+
+0
+100
+
+
+
+
+
+127
+127
+127
+127
+0
+111
+100
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0
+0

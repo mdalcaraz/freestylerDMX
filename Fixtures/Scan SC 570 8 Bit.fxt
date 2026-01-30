@@ -1,0 +1,132 @@
+FUTURELIGHT
+Comments:
+"Made by Adam Collins 2006
+djsupport2006@googlemail.com
+Tested : Yes
+
+
+
+
+
+
+
+
+
+
+"
+Scan SC 570 8 Bit
+8
+1
+2
+sc570.gif
+6
+13
+0
+Black.bmp
+46
+whitecircle02.bmp
+64
+SlowStrobe.bmp
+127
+FastStrobe.bmp
+141
+f_color1.bmp
+154
+Custom Gobo 018.bmp
+167
+Custom Gobo 003.bmp
+180
+Custom Gobo 040.bmp
+192
+Custom Gobo 056.bmp
+205
+Custom Gobo 021.bmp
+218
+scan25-4Beam_2.BMP
+231
+Custom Gobo 039.bmp
+244
+Custom Gobo 023.bmp
+5
+15
+0
+White.bmp
+10
+Turquoise.bmp
+21
+Red 304.bmp
+32
+Cyan 401.bmp
+42
+Green 201.bmp
+53
+magenta.bmp
+64
+lightblue.bmp
+74
+Yellow 601.bmp
+85
+Green 204.bmp
+96
+Pink 312.bmp
+106
+Bleu.bmp
+117
+Orange 306.bmp
+128
+RainbowFWD-fast.bmp
+158
+RAINBOWFWD-MED.Bmp
+190
+RainbowFWD-slow.bmp
+0
+0
+7
+75
+0
+ 0 
+Pan
+Tilt
+Speed P/T
+Lamp
+Color1
+Gobo1
+Shutter
+PrismRot.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Macros
+ 3 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+138
+-1 
+3sideprism.bmp
+
+ 0 
+
+0
+0
+0
+0
+8
+ 0 
+4
+128
+230
+ 0 

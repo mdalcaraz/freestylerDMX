@@ -1,0 +1,135 @@
+ABSTRACT VRX
+Comments:
+"
+
+"
+VR 8
+6
+1
+2
+Abstract_VRX_G.gif
+4
+16
+0
+Black.bmp
+16
+Open Gobo.bmp
+32
+No Gobo Image.bmp
+48
+Star2.BMP
+64
+No Gobo Image.bmp
+80
+No Gobo Image.bmp
+96
+No Gobo Image.bmp
+112
+No Gobo Image.bmp
+128
+No Gobo Image.bmp
+144
+No Gobo Image.bmp
+160
+No Gobo Image.bmp
+176
+No Gobo Image.bmp
+192
+No Gobo Image.bmp
+242
+SlowStrobe.bmp
+248
+Med.bmp
+254
+FastStrobe.bmp
+3
+15
+0
+White.bmp
+16
+Red 304.bmp
+32
+Bleu.bmp
+48
+Green 201.bmp
+64
+Y52-Yellow.bmp
+80
+Cyan.bmp
+96
+Orange 306.bmp
+112
+magenta.bmp
+128
+Green 204.bmp
+144
+Pink.bmp
+160
+UVPass.bmp
+176
+blue1.bmp
+242
+RainbowFWD-slow.bmp
+248
+RAINBOWFWD-MED.Bmp
+254
+RainbowFWD-fast.bmp
+5
+4
+5
+stop.gif
+12
+Rotating CW Fast.bmp
+60
+Rotating CW Medium.bmp
+112
+Rotating CW Slow.bmp
+0
+6
+8
+4
+ 0 
+Pan
+Tilt
+Color1
+Gobo1
+Gobo2
+Shutter
+6
+224
+236
+255
+
+
+
+
+
+
+
+
+
+Macros
+ 2 
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+
+
+
+
+
+
+

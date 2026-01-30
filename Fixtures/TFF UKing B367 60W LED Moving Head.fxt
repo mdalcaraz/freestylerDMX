@@ -1,0 +1,482 @@
+Two For Flinching
+Comments:
+"12Channel Mode
+1 Pan
+2 Pan Fine
+3 Tilt
+4 Tilt Fine
+5 Color
+6 Gobo
+7 Strobe
+8 Dimmer
+9 PanTilt Tracking Speed
+10 Auto Modes
+11 Diagnostics and Reset
+12 LED Ring"
+UKing B367 60W LED Moving Head
+12
+1
+3
+xmove.gif
+6
+19
+0
+UKing B367\UKing-B367-Gobo-0-Open.gif
+8
+UKing B367\UKing-B367-Gobo-1-Sunflower.gif
+16
+UKing B367\UKing-B367-Gobo-2-6-Point-Fins.gif
+24
+UKing B367\UKing-B367-Gobo-3-Rose.gif
+32
+UKing B367\UKing-B367-Gobo-4-Hollow-Rose.gif
+40
+UKing B367\UKing-B367-Gobo-5-7-Point-Flower.gif
+48
+UKing B367\UKing-B367-Gobo-6-Star-Field.gif
+56
+UKing B367\UKing-B367-Gobo-7-Abstract.gif
+64
+UKing B367\UKing-B367-Gobo-0-Open.gif
+72
+UKing B367\UKing-B367-Gobo-1-Sunflower.gif
+80
+UKing B367\UKing-B367-Gobo-2-6-Point-Fins.gif
+88
+UKing B367\UKing-B367-Gobo-3-Rose.gif
+96
+UKing B367\UKing-B367-Gobo-4-Hollow-Rose.gif
+104
+UKing B367\UKing-B367-Gobo-5-7-Point-Flower.gif
+112
+UKing B367\UKing-B367-Gobo-6-Star-Field.gif
+120
+UKing B367\UKing-B367-Gobo-7-Abstract.gif
+128
+Misc_Gobo_Rot_S.gif
+192
+Misc_Gobo_Rot_M.gif
+255
+Misc_Gobo_Rot_F.gif
+5
+17
+0
+UKing B367\UKing-B367-0-White.gif
+10
+UKing B367\UKing-B367-1-Red.gif
+20
+UKing B367\UKing-B367-2-Yellow.gif
+30
+UKing B367\UKing-B367-3-Blue.gif
+40
+UKing B367\UKing-B367-4-Green.gif
+50
+UKing B367\UKing-B367-5-Orange.gif
+60
+UKing B367\UKing-B367-6-Purple.gif
+70
+UKing B367\UKing-B367-7-Cyan.gif
+80
+UKing B367\UKing-B367-8-Cyan-Purple.gif
+90
+UKing B367\UKing-B367-9-Purple-Orange.gif
+100
+UKing B367\UKing-B367-10-Orange-Green.gif
+110
+UKing B367\UKing-B367-11-Green-Blue.gif
+120
+UKing B367\UKing-B367-12-Blue-Yellow.gif
+130
+UKing B367\UKing-B367-13-Yellow-Red.gif
+140
+Slow_CWRotate.bmp
+200
+Med_CWRotate.bmp
+255
+Fast_CWRotate.bmp
+0
+12
+26
+0
+lamp_off.bmp
+5
+UKing B367\UKing-B367-LED-1-Red.gif
+20
+UKing B367\UKing-B367-LED-2-Green.gif
+35
+UKing B367\UKing-B367-LED-3-Blue.gif
+50
+UKing B367\UKing-B367-LED-4-Yellow.gif
+65
+UKing B367\UKing-B367-LED-5-Purple.gif
+80
+UKing B367\UKing-B367-LED-6-Cyan.gif
+95
+UKing B367\UKing-B367-LED-7-White.gif
+110
+Misc_Rainbow_CW_Med.gif
+118
+UKing B367\UKing-B367-LED-8-Red-Ringer.gif
+126
+UKing B367\UKing-B367-LED-9-Green-Ringer.gif
+134
+UKing B367\UKing-B367-LED--10-Blue-Ringer.gif
+142
+UKing B367\UKing-B367-LED-11-Yellow-Ringer.gif
+150
+UKing B367\UKing-B367-LED-12-Purple-Ringer.gif
+158
+UKing B367\UKing-B367-LED-13-Cyan-Ringer.gif
+166
+UKing B367\UKing-B367-LED-14-White-Ringer.gif
+174
+UKing B367\UKing-B367-LED-15-Red-Yellow.gif
+182
+UKing B367\UKing-B367-LED-16-Red-Purple.gif
+190
+UKing B367\UKing-B367-LED-17-Green-Yellow.gif
+198
+UKing B367\UKing-B367-LED-18-Blue-Purple.gif
+206
+UKing B367\UKing-B367-LED-19-Red-Blue-Green.gif
+214
+UKing B367\UKing-B367-LED-20-Red-Yellow-Purple.gif
+222
+UKing B367\UKing-B367-LED-21-Blue-Green-Yellow.gif
+230
+UKing B367\UKing-B367-LED-22-Blue-Cyan-Purple.gif
+238
+Rainbow.bmp
+250
+Misc_Rainbow_CW_Med.gif
+8
+255
+0
+ 0 
+Pan
+Pan16bit
+Tilt
+Tilt16bit
+Color
+Gobo
+Strobe
+Dimmer
+PanTilt Speed
+Macro
+Reset
+LED Ring
+7
+86
+172
+250
+8
+
+
+
+11
+255
+
+
+
+Macros
+ 16 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+0
+-1 
+-1 
+aa_DMX mode.bmp
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+60
+-1 
+-1 
+Auto4.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+85
+-1 
+-1 
+Auto 3.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+110
+-1 
+-1 
+Auto 2.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+135
+-1 
+-1 
+Auto 1.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+160
+-1 
+-1 
+Misc_Flash_Sound.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+185
+-1 
+-1 
+Misc_Green_Sound.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+210
+-1 
+-1 
+Misc_Red_Green_Sound.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+235
+-1 
+-1 
+Misc_Red_Sound.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+0
+-1 
+Off.BMP
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+21
+-1 
+Pan.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+101
+-1 
+tilt.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+201
+-1 
+pan tilt.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+255
+-1 
+Misc_Text_Reset.gif
+
+ 0 
+
+0
+2
+4
+
+
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+255
+
+
+
+
+0
+127
+127
+127
+127
+0
+0
+0
+255
+0
+0
+0
+95
+540
+270
+127
+127
+127
+127
+0
+0
+0
+0
+0
+0
+0
+0
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+0
+0-0-0-0
+
+
+1
+10
+5
+11
+3
+2
+7
+9
+
+
+
+
+
+
+
+
+
+Sliders
+ 0 
+
+
+
+

@@ -1,0 +1,73 @@
+Abstract
+Comments:
+"Created: M.Harris
+Tested: Yes
+Device: Velleman K8062
+Date: September 20th 2005
+NB: Does not work with Enttec Open USB
+NB: Abstract Fixtures have Pins 2 & 3 reversed
+
+
+
+"
+Scenesetter 250
+2
+
+
+Scenesetter 250.gif
+0
+2
+9
+0
+Black.bmp
+32
+White.bmp
+62
+Red.bmp
+92
+Blue.bmp
+120
+Green.bmp
+150
+Yellow.bmp
+182
+lightblue.bmp
+212
+812-orange1.bmp
+242
+Pink 312.bmp
+0
+0
+0
+0
+0
+ 0 
+Lamp
+Shutter
+
+
+
+
+1
+
+
+
+
+
+
+
+
+Macros
+ 2 
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+

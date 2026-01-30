@@ -1,0 +1,115 @@
+PR lighting
+Comments:
+"
+
+"
+Space Craft
+3
+
+
+Spacecraft.gif
+0
+1
+11
+0
+Black.bmp
+28
+White.bmp
+47
+Red.bmp
+66
+Blue.bmp
+84
+blue1.bmp
+106
+Pink.bmp
+123
+Green 203.bmp
+142
+Purple.bmp
+161
+Yellow.bmp
+175
+Rainbow.bmp
+200
+CWRotate.bmp
+0
+0
+0
+0
+0
+ 0 
+Color1
+Barrel Rot
+Dimmer
+
+
+
+
+3
+
+
+
+
+
+
+
+
+Macros
+ 12 
+-1 
+100
+-1 
+stop.gif
+-1 
+5
+-1 
+CWRotate.bmp
+-1 
+40
+-1 
+CWRotate.bmp
+-1 
+75
+-1 
+CWRotate.bmp
+-1 
+185
+-1 
+CCWRotate.bmp
+-1 
+225
+-1 
+CCWRotate.bmp
+-1 
+250
+-1 
+CCWRotate.bmp
+-1 
+-1 
+-1 
+
+-1 
+-1 
+-1 
+
+-1 
+-1 
+-1 
+
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+

@@ -1,0 +1,116 @@
+Futurelight
+Comments:
+"Author: Man of Light
+www.mintiworld.de
+
+Version: 1.2
+Tested: No
+
+
+
+
+"
+MH-840
+16
+1
+2
+MH-840.gif
+0
+7
+8
+0
+White.bmp
+16
+Red.bmp
+36
+Blue.bmp
+48
+darkGreen.bmp
+64
+lightOrange.bmp
+80
+CTC 3200-5600.bmp
+96
+CTC 3500-5600.bmp
+112
+UV.bmp
+0
+0
+15
+255
+0
+ 1 
+8
+9
+10
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+XY Speed
+Lamp / Fan
+Color
+Cyan
+Magenta
+Yellow
+Speed CMY
+Colormacro
+Effects
+Zoom
+Shutter
+Intensity
+
+
+
+
+
+16
+
+14
+
+
+
+
+
+6
+130
+lamp_on.bmp
+6
+235
+lamp_off.bmp
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 0 
+
+0
+3
+4
+0
+0
+ 0 
+6
+130
+235

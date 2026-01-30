@@ -1,0 +1,189 @@
+chauvet
+Comments:
+"Version: 2.0
+Author: DjNeaj
+Tested: soon
+Nb: corrected gobos and colors images & dmx values
+add macros
+review all dmx configuration
+
+
+
+
+
+
+
+
+
+"
+MiniLegend 2006
+5
+1
+2
+SPOTKNIGHT.gif
+4
+17
+0
+black.bmp
+5
+Open.BMP
+11
+Concept2-11.BMP
+20
+3DNut.bmp
+30
+Virus.bmp
+39
+Web.bmp
+48
+I-Rock6.bmp
+55
+Stardust2.bmp
+64
+inf diamond.bmp
+72
+Radio Active.gif
+80
+Wizard.BMP
+90
+Star2.BMP
+99
+dotstripe.bmp
+107
+Concept2-19.BMP
+115
+Atomic.BMP
+124
+JBSysDynamo 10.bmp
+133
+Fast_L.gif
+5
+19
+0
+Wit.bmp
+8
+Donkergroen.bmp
+16
+Donkergroen-Paars.bmp
+23
+Paars.bmp
+31
+Lichtblauw.bmp
+38
+Lichtoranje.bmp
+46
+Rood.bmp
+53
+Rood-Blauw.bmp
+61
+Blauw.bmp
+68
+Ultra Violet.bmp
+76
+Lichtgroen.bmp
+83
+Lichtgroen-Oranje.bmp
+91
+Oranje.bmp
+98
+Oranje-Geel.bmp
+106
+Geel.bmp
+113
+Geel-Roze.bmp
+121
+Roze.bmp
+129
+Slow_CWRotate.bmp
+255
+Fast_CWRotate.bmp
+0
+0
+3
+0
+0
+ 0 
+Pan
+Tilt
+Lamp
+Gobo1
+Color1
+3
+91
+135
+185
+
+
+
+
+
+
+
+
+
+Macros
+ 10 
+0
+0
+0
+0
+0
+acrobat-reset.gif
+-1 
+-1 
+17
+-1 
+-1 
+strobo on.bmp
+-1 
+-1 
+90
+-1 
+-1 
+strobo on.bmp
+-1 
+-1 
+131
+-1 
+-1 
+strobo on.bmp
+-1 
+-1 
+-1 
+-1 
+130
+Slow_CWRotate.bmp
+-1 
+-1 
+-1 
+-1 
+190
+Med_CWRotate.bmp
+-1 
+-1 
+-1 
+-1 
+250
+Fast_CWRotate.bmp
+-1 
+-1 
+11
+-1 
+-1 
+Open.BMP
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+3
+255
+0
+ 0 
+ 0 
+
+

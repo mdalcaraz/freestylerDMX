@@ -1,0 +1,101 @@
+Abstract
+Comments:
+"Created: M.Harris
+Tested: Yes
+Device: Velleman K8062 & Enttec Open USB
+Date: September 20th 2005
+NB: Abstract Fixtures have Pins 2 & 3 reversed
+"
+Futurescan II CE
+4
+1
+2
+Abstract_FutureScan2.gif
+4
+8
+16
+Open.BMP
+32
+812-gobo11.bmp
+48
+Fries.bmp
+64
+FS2_3.gif
+80
+Triangle.BMP
+96
+vrx_circle.gif
+112
+25 Holes Pink Outer.gif
+128
+stars.bmp
+3
+8
+16
+White.bmp
+24
+Red2.bmp
+42
+MediumBlue.bmp
+60
+Green 203.bmp
+74
+LightYellow.bmp
+92
+lightblue.bmp
+106
+812-orange1.bmp
+124
+Darkpink.bmp
+0
+3
+7
+18
+Red White.gif
+35
+Red-blue.bmp
+52
+Blue Green.gif
+67
+Green Yellow.gif
+84
+Yellow Blue.gif
+99
+Blue Orange.gif
+116
+Orange Pink.gif
+4
+16
+0
+ 0 
+Pan
+Tilt
+Color2
+Shutter
+4
+225
+240
+255
+
+
+
+
+
+
+
+
+
+Macros
+ 2 
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+

@@ -1,0 +1,81 @@
+Geni
+Comments:
+"
+
+
+
+Author: LJ Robin
+Version 1.0
+Tested: Yes (Works)
+
+
+"
+FL-1800D MKII
+2
+
+
+fl1800.gif
+0
+0
+0
+0
+0
+0
+0
+ 0 
+Shutter
+Dimmer
+1
+11
+128
+249
+2
+
+
+
+
+
+
+
+
+Macros
+ 9 
+255
+1
+triggerslow.gif
+255
+128
+triggermed.gif
+255
+255
+triggerfast.gif
+0
+0
+STOP_.bmp
+11
+1
+Strobe Slow.gif
+128
+128
+Strobe Med.GIF
+249
+255
+Strobe Fast.gif
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+255

@@ -1,0 +1,602 @@
+ShowTec
+Comments:
+"Author: James Lawson-Smith
+Version: 1.0
+Tested: NO
+Set unit to 11 ch, 540 Pan & 270 Tilt
+JamesLS Lighting Ireland"
+Phantom 25 LED Spot 11 ch (40185)
+11
+1
+2
+LED25Spot.gif
+9
+10
+4
+Open Gobo.bmp
+9
+JamesLS\Phantom 25 LED Spot\Gogo09.gif
+15
+JamesLS\Phantom 25 LED Spot\Gogo08.gif
+20
+JamesLS\Phantom 25 LED Spot\Gogo07.gif
+26
+JamesLS\Phantom 25 LED Spot\Gogo06.gif
+33
+JamesLS\Phantom 25 LED Spot\Gogo05.gif
+38
+JamesLS\Phantom 25 LED Spot\Gogo04.gif
+43
+JamesLS\Phantom 25 LED Spot\Gogo03.gif
+50
+JamesLS\Phantom 25 LED Spot\Gogo02.gif
+55
+JamesLS\Phantom 25 LED Spot\Gogo01.gif
+6
+20
+4
+White.bmp
+8
+Yellow.bmp
+13
+Pink 312.bmp
+20
+Green 206.bmp
+26
+Red.bmp
+33
+blue1.bmp
+38
+C_orange.bmp
+44
+812-blue.bmp
+52
+Green 204.bmp
+56
+lee_026_brightred.bmp
+66
+JamesLS\SpColWhiteYellow.gif
+72
+JamesLS\SpColYellowPink.gif
+78
+JamesLS\SpColPinkGreen.gif
+84
+JamesLS\SpColGreenRed.gif
+90
+JamesLS\SpColRedLightBlue.gif
+97
+JamesLS\SpColLightBlueOrange.gif
+103
+JamesLS\SpColOrangeDrkBlue.gif
+109
+JamesLS\SpColDrkBlueLtGreen.gif
+114
+JamesLS\SpColLtGreenBrRed.gif
+120
+JamesLS\SpColBrRedWhite.gif
+9
+9
+64
+JamesLS\Phantom 25 LED Spot\Gogo01Shake.gif
+74
+JamesLS\Phantom 25 LED Spot\Gogo02Shake.gif
+80
+JamesLS\Phantom 25 LED Spot\Gogo03Shake.gif
+86
+JamesLS\Phantom 25 LED Spot\Gogo04Shake.gif
+92
+JamesLS\Phantom 25 LED Spot\Gogo05Shake.gif
+98
+JamesLS\Phantom 25 LED Spot\Gogo06Shake.gif
+104
+JamesLS\Phantom 25 LED Spot\Gogo07Shake.gif
+110
+JamesLS\Phantom 25 LED Spot\Gogo08Shake.gif
+116
+JamesLS\Phantom 25 LED Spot\Gogo09Shake.gif
+6
+6
+128
+CW Slow.bmp
+134
+CW Medium.bmp
+160
+CCW Medium.bmp
+191
+CW Fast.bmp
+192
+CCW Slow.bmp
+255
+CCW Fast.bmp
+7
+5
+2
+ 0 
+Pan
+Tilt
+Pan16bit
+Tilt16bit
+Pan/Tilt Speed
+Color Wheel
+Shutter/Strobe
+Dimmer
+Gobo
+Channel Functions
+Built-in Programs
+7
+10
+110
+210
+8
+
+
+5
+10
+230
+
+
+
+Macros
+ 28 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+10
+Prog 01.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+25
+Prog 02.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+44
+Prog 03.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+60
+Prog 04.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+75
+Prog 05.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+90
+Prog 06.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+110
+Prog 07.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+120
+Prog 08.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+140
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+160
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+170
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+186
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+205
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+220
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+240
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+250
+Prog Audio.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+10
+-1 
+Generic\Misc_Movement_Blackout.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+90
+-1 
+Generic\Misc_Movement_No_Blackout.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+30
+-1 
+Generic\Misc_Gobo_Shift_Without_Blackout.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+110
+-1 
+Generic\Misc_Gobo_Shift_Blackout.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+50
+-1 
+Generic\Misc_Color_Shift_Blackout.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+150
+-1 
+Generic\Misc_Text_Reset_Motor_Scan.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+170
+-1 
+Generic\Misc_Text_Reset_Motor_Other.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+190
+-1 
+Generic\Misc_Text_Reset_Color.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+210
+-1 
+Generic\Misc_Text_Reset_Gobo.gif
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+-1 
+230
+-1 
+Generic\Misc_Text_Reset_All.gif
+
+ 0 
+
+9
+6
+128
+CW Slow.bmp
+160
+CW Medium.bmp
+191
+CW Fast.bmp
+192
+CCW Slow.bmp
+234
+CCW Medium.bmp
+255
+CCW Fast.bmp
+3
+4
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+255
+
+
+
+
+
+127
+127
+127
+127
+127
+0
+5
+255
+0
+0
+0
+540
+270
+127
+127
+127
+127
+127
+4
+5
+255
+3
+5
+5
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+
+
+
+
+
+
+255
+0
+
+
+
+
+
+
+0
+0-0-0-0
+
+
+1
+5
+4
+3
+10
+6
+2
+11
+8
+
+
+
+
+
+
+
+
+
+
+

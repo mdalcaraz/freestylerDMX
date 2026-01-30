@@ -1,0 +1,149 @@
+Robe
+Comments:
+"by Craig Caldwell
+Robe Scan 575XT Mode 1
+16 Bit Resolution
+Same DMX Protocol as Coemar DigiScan
+Version 1.2
+Tested March 22, 2006
+
+"
+Scan 575XT Mode 1
+16
+1
+2
+Robe Scan575xt.gif
+8
+15
+0
+Open.BMP
+64
+Rotating CW Fast.bmp
+96
+Stop.bmp
+97
+Rotating CCW Slow.bmp
+128
+R_Color1.bmp
+135
+R_Blue.BMP
+141
+15020115.bmp
+154
+Holes3.bmp
+167
+Swirl.bmp
+180
+Ring.BMP
+192
+R_Leafs.bmp
+205
+4Beam.BMP
+218
+15010142.bmp
+231
+Combs.bmp
+244
+Star2.BMP
+7
+15
+0
+Open2.bmp
+10
+812-gren3.bmp
+21
+Red 305.bmp
+32
+Cyan 104.bmp
+42
+Green 201.bmp
+53
+Magenta 501.bmp
+64
+lightblue.bmp
+74
+Yellow 601.bmp
+85
+Green 203.bmp
+96
+Pink 312.bmp
+106
+Blue 111.bmp
+117
+Orange 306M.Bmp
+128
+RainbowFWD-fast.bmp
+191
+Rainbow.bmp
+194
+RainbowREW-slow.bmp
+11
+8
+0
+Open.BMP
+32
+Turbine_Blue-White.bmp
+64
+R_Glass1.bmp
+96
+R_Stripes.bmp
+128
+R_Galaxy.bmp
+160
+15040011.bmp
+192
+holes_circle.bmp
+224
+Roation.bmp
+0
+15
+32
+0
+ 0 
+Pan
+Tilt
+
+
+
+Lamp
+Color1
+Gobo1
+Prism
+PrismRot.
+Gobo2
+GoboRot2
+Iris
+Focus
+Shutter
+Dimmer
+15
+64
+80
+95
+16
+13
+14
+
+6
+128
+
+12
+9
+Macros
+ 2 
+
+ 0 
+9
+0
+1
+2
+0
+10
+ 0 
+6
+128
+230
+ 0 
+ 0 
+
+

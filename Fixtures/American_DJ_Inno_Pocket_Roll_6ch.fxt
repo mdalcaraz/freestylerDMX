@@ -1,0 +1,247 @@
+American DJ
+Comments:
+""
+Inno Pocket Roll
+6
+1
+2
+innopocketroll.gif
+4
+18
+5
+Open.BMP
+10
+ADJ CS Gobo 1.bmp
+18
+ADJ CS Gobo 2.bmp
+32
+ADJ CS Gobo 4 Shake.bmp
+38
+ADJ CS Gobo 5 Shake.bmp
+45
+ADJ CS Gobo 6 Shake.bmp
+52
+ADJ CS Gobo 7.bmp
+60
+ADJ CS Gobo 8.bmp
+68
+ADJ CS Open Shake.bmp
+75
+ADJ CS Gobo 1 Shake.bmp
+82
+ADJ CS Gobo 2 Shake.bmp
+88
+ADJ CS Gobo 3 Shake.bmp
+95
+ADJ CS Gobo 4 Shake.bmp
+102
+ADJ CS Gobo 5 Shake.bmp
+110
+ADJ CS Gobo 6 Shake.bmp
+118
+ADJ CS Gobo 7 Shake.bmp
+125
+ADJ CS Gobo 8 Shake.bmp
+175
+ROTATION_f_cw.bmp
+0
+0
+0
+3
+10
+5
+ 0 
+Pan
+Tilt
+Shutter
+Gobo
+Dimmer
+Dimmer Mode
+
+25
+85
+115
+5
+6
+
+
+
+
+
+
+
+Macros
+ 15 
+-1 
+-1 
+-1 
+140
+-1 
+-1 
+GoboRoationSlow.bmp
+-1 
+-1 
+-1 
+180
+-1 
+-1 
+GoboRoationMed.bmp
+-1 
+-1 
+-1 
+220
+-1 
+-1 
+GoboRoationFast.bmp
+-1 
+-1 
+30
+-1 
+-1 
+-1 
+STROBE_slow2.bmp
+-1 
+-1 
+75
+-1 
+-1 
+-1 
+STROBE_med2.bmp
+-1 
+-1 
+115
+-1 
+-1 
+-1 
+STROBE_fast2.bmp
+-1 
+110
+-1 
+-1 
+-1 
+-1 
+CW Slow.bmp
+-1 
+50
+-1 
+-1 
+-1 
+-1 
+CW Medium.bmp
+-1 
+100
+-1 
+-1 
+-1 
+-1 
+CW Fast.bmp
+-1 
+145
+-1 
+-1 
+-1 
+-1 
+CCW Slow.bmp
+-1 
+190
+-1 
+-1 
+-1 
+-1 
+CCW Medium.bmp
+-1 
+230
+-1 
+-1 
+-1 
+-1 
+CCW Fast.bmp
+-1 
+-1 
+5
+-1 
+-1 
+-1 
+Blackout.bmp
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+0
+255
+
+
+
+
+135
+255
+127
+10
+255
+255
+255
+180
+180
+127
+127
+0
+0
+0
+0
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+0
+
+255
+0
+
+
+
+
+
+
+
+
+
+
+
+
+0
+0-0-0-0
+
+
+-1

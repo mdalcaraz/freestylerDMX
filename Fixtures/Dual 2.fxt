@@ -1,0 +1,221 @@
+Jbsystems
+Comments:
+"Author: LJ Robin
+Version 1.0
+Tested: Yes (Works)
+
+
+
+
+
+
+
+
+
+
+
+"
+Dual 1
+8
+5
+6
+Dualscan.gif
+8
+13
+011
+Open.BMP
+012
+Lightgreen+Pink.bmp
+024
+Yellow dual.bmp
+035
+Red+Green+Blue dual.bmp
+047
+Lightgreen dual.bmp
+059
+Pink.bmp
+070
+4Color.bmp
+082
+Magenta dual.bmp
+094
+Blue dual.bmp
+105
+Blue+Magenta.bmp
+117
+Green dual.bmp
+128
+Slow Gobochange.bmp
+255
+Fast Gobochange.bmp
+0
+7
+7
+007
+Blackout.bmp
+008
+Open dual.bmp
+016
+Slow Shutter.bmp
+131
+Fast Shutter.bmp
+132
+Slow Shaking.bmp
+247
+Fast Shaking.bmp
+248
+Open dual.bmp
+0
+7
+008
+000
+ 0 
+
+
+
+
+Pan
+Tilt
+Shutter
+Gobo1
+7
+016
+075
+131
+
+
+
+
+
+
+
+
+
+Macros
+ 14 
+-1 
+-1 
+-1 
+-1 
+127
+127
+16
+11
+STROBE_slow2.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+75
+11
+STROBE_med2.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+131
+11
+STROBE_fast2.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+24
+Yellow dual.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+47
+Lightgreen dual.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+59
+Pink.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+70
+4Color.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+82
+Magenta dual.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+94
+Blue dual.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+117
+Green dual.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+128
+Slow Gobochange.bmp
+-1 
+-1 
+-1 
+-1 
+127
+127
+8
+255
+Fast Gobochange.bmp
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+
+

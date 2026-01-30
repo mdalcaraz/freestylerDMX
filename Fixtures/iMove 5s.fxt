@@ -1,0 +1,178 @@
+Jbsystems
+Comments:
+"
+Author: LJ Robin
+Version 1.0
+Tested: No ! 
+
+
+
+
+"
+iMove 5s
+5
+1
+2
+iMove 5s.gif
+4
+17
+008
+Open.BMP
+017
+812-gobo11.bmp
+025
+3DNut.bmp
+034
+Virus.bmp
+043
+Web.bmp
+051
+drops.gif
+059
+15040011.bmp
+068
+inf diamond.bmp
+076
+Radio Active.gif
+085
+Wizard.BMP
+093
+812-gobo7.bmp
+102
+dotstripe.bmp
+110
+812-gobo10.bmp
+119
+Atomic.BMP
+127
+imove5.gif
+128
+Fast Gobochange.bmp
+255
+Slow Gobochange.bmp
+5
+19
+007
+White.bmp
+015
+Green 201.bmp
+022
+Green-Magenta.bmp
+030
+magenta.bmp
+037
+lightblue.bmp
+045
+Amber.bmp
+052
+Red 304.bmp
+060
+Red-blue.bmp
+067
+Bleu.bmp
+075
+UVPass.bmp
+082
+Lichtgroen.bmp
+090
+Lichtgroen-Oranje.bmp
+097
+Orange 306.bmp
+105
+Oranje-Geel.bmp
+112
+Yellow.bmp
+120
+Geel-Roze.bmp
+127
+Pink 312.bmp
+128
+RainbowFWD-fast.bmp
+255
+RainbowFWD-slow.bmp
+0
+0
+3
+15
+000
+ 0 
+Pan
+Tilt
+Lamp/Strob
+Gobo
+Color
+3
+132
+173
+247
+
+
+
+
+
+
+
+
+
+Macros
+ 9 
+-1 
+-1 
+247
+-1 
+-1 
+Shake Fast.bmp
+-1 
+-1 
+190
+-1 
+-1 
+Shake Med.bmp
+-1 
+-1 
+132
+-1 
+-1 
+Shake Slow.bmp
+-1 
+-1 
+0
+-1 
+-1 
+STOP_.bmp
+-1 
+-1 
+131
+-1 
+-1 
+Strobe Fast.gif
+-1 
+-1 
+74
+-1 
+-1 
+Strobe Med.GIF
+-1 
+-1 
+16
+-1 
+-1 
+Strobe Slow.gif
+
+ 0 
+
+0
+0
+0
+0
+0
+ 0 
+
+
+
+ 0 
+ 0 
+
+
+
+
